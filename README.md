@@ -1,5 +1,11 @@
 # The Moon Finally Answers Back — entry
 
+![make.fun badge](https://make.fun/badge/u-mang-the-moon-finally-answers-back-781a7ec1.svg)
+![rank badge](https://make.fun/badge/u-mang-the-moon-finally-answers-back-781a7ec1/783283/make-fun-moon-answers-back/rank.svg)
+![reward badge](https://make.fun/badge/u-mang-the-moon-finally-answers-back-781a7ec1/783283/make-fun-moon-answers-back/reward.svg)
+
+Bounty: [The Moon Finally Answers Back on make.fun](https://make.fun/bounty/u-mang-the-moon-finally-answers-back-781a7ec1)
+
 ## Bounty
 
 - **Title:** The Moon Finally Answers Back
